@@ -50,3 +50,6 @@ playwright-report/
 # Temporary files
 *.log
 dsh-preset-claude-code/
+
+# DeepSeek Harness local state
+.dsh/
