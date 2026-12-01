@@ -53,3 +53,4 @@ dsh-preset-claude-code/
 
 # DeepSeek Harness local state
 .dsh/
+.dsh-kanban.json
